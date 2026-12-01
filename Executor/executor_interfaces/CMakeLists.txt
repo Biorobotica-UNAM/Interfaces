@@ -28,10 +28,10 @@ endif()
 rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/UpdateKnowledge.srv"
   "msg/RobotContext.msg"
-  "msg/TaskResult.msg"
-  "msg/TaskFeedback.msg"
-  "msg/TaskStep.msg"
-  "action/ExecuteTask.action"
+  "msg/SkillResult.msg"
+  "msg/SkillFeedback.msg"
+  "msg/SkillStep.msg"
+  "action/Skill.action"
   DEPENDENCIES std_msgs
 )
 
